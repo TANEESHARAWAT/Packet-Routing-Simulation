@@ -1,0 +1,2 @@
+# simulation-of-packet-routing
+The goal of this project is to simulate how data packets are sent and routed in a computer network. It shows how routers forward packets based on IP addresses and network paths. The system uses a graphical interface to let users create a network, add routers and links, and watch how packets travel from one device to another. It also uses a basic routing protocol (link-state) to find the best paths for the packets.
